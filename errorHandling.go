@@ -13,6 +13,5 @@ func errHan(v any) []string {
 	if validate.Kind() == reflect.Pointer {
 		v = validate.Elem()
 	}
-	var err []string
 
 }
